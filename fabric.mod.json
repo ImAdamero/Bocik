@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "traktorbot",
+  "version": "1.0",
+  "name": "TraktorBot",
+  "environment": "client",
+  "entrypoints": { "client": ["traktorbot.TraktorBot"] },
+  "depends": { "minecraft": "1.21.11", "fabricloader": ">=0.18.1", "fabric-api": "*" }
+}
